@@ -1,0 +1,11 @@
+{
+  "latestVersionCode": 27,
+  "latestVersionName": "3.8",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.8.27/card-map-v3.8.27.apk",
+  "apkSize": 55097462,
+  "sha256": "f32189c13277fa288edcd00d74965f01fe1defa571a56d9368c82f6de5088f49",
+  "forceUpdate": false,
+  "minSupportedVersionCode": 1,
+  "notes": "v3.8：更新源切换到本仓库；v3.7 及更早版本请手动安装一次 3.8。",
+  "updatedAt": "2026-11-28"
+}
