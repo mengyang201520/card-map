@@ -6,7 +6,7 @@
 
 ## 直接安装
 
-到 [Releases](/releases/latest) 下载最新版 `card-map-vX.Y.Z.apk` 安装即可。
+到 [Releases](https://github.com/mengyang201520/card-map/releases) 下载最新版 `card-map-vX.Y.Z.apk` 安装即可。
 
 - 支持 Android 6.0 及以上，手机与平板通用（平板支持横屏，列表自动转为右侧栏）
 - 覆盖安装不丢数据（打卡记录、筛选设置、到期日都保留）
@@ -28,7 +28,7 @@
 | 3.0 | 19 | 多卡支持 |
 | 2.x / 1.x | 10–18 | 早期单卡版本 |
 
-完整历史见 [Releases](/releases)。
+完整历史见 [Releases](https://github.com/mengyang201520/card-map/releases)。
 
 ## 数据规模
 
