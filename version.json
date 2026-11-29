@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 27,
-  "latestVersionName": "3.8",
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.8.27/card-map-v3.8.27.apk",
+  "latestVersionCode": 28,
+  "latestVersionName": "3.9",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.9.28/card-map-v3.9.28.apk",
   "apkSize": 55097462,
-  "sha256": "f32189c13277fa288edcd00d74965f01fe1defa571a56d9368c82f6de5088f49",
+  "sha256": "f8e5a8c436c707e668740ebe51215bcd57f76499b2e5cde2489b3c5d51776f39",
   "forceUpdate": false,
   "minSupportedVersionCode": 1,
-  "notes": "v3.8：更新源切换到本仓库；v3.7 及更早版本请手动安装一次 3.8。",
-  "updatedAt": "2026-11-28"
+  "notes": "v3.9：平板/横屏自适应、底图文字放大一倍、景点名提前一档显示。",
+  "updatedAt": "2026-11-29"
 }
