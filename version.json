@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 29,
-  "latestVersionName": "3.10",
+  "latestVersionCode": 30,
+  "latestVersionName": "3.11",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.10.29/card-map-v3.10.29.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.10.29/card-map-v3.10.29.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.10.29/card-map-v3.10.29.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.10.29/card-map-v3.10.29.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk"
   ],
-  "apkSize": 55101558,
-  "sha256": "a39de5322db479202c8906af62a1fd0f0709627eefb7bcc649844e7e00278fac",
-  "releaseTag": "v3.10.29",
-  "assetName": "card-map-v3.10.29.apk",
-  "updatedAt": "2026-11-29",
-  "notes": "v3.10：更新下载支持多线路自动切换，国内不再卡 0 速度。"
+  "apkSize": 55105654,
+  "sha256": "83467dc9f57276cc8b79cbb6b15ad332f1bad983df96823a6c467a3f1cae07d5",
+  "releaseTag": "v3.11.30",
+  "assetName": "card-map-v3.11.30.apk",
+  "updatedAt": "2026-11-30",
+  "notes": "v3.11：底图文字恢复清晰、横屏按钮归位、启动自动检查更新。"
 }
