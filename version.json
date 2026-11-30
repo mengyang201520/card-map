@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 30,
-  "latestVersionName": "3.11",
+  "latestVersionCode": 31,
+  "latestVersionName": "3.12",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.12.31/card-map-v3.12.31.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.11.30/card-map-v3.11.30.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.12.31/card-map-v3.12.31.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.12.31/card-map-v3.12.31.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.12.31/card-map-v3.12.31.apk"
   ],
   "apkSize": 55105654,
-  "sha256": "83467dc9f57276cc8b79cbb6b15ad332f1bad983df96823a6c467a3f1cae07d5",
-  "releaseTag": "v3.11.30",
-  "assetName": "card-map-v3.11.30.apk",
+  "sha256": "49d81dc4863fb8aa14c6f0ad1ed28ab9df2946b1797790d74f78b7a46a7822d7",
+  "releaseTag": "v3.12.31",
+  "assetName": "card-map-v3.12.31.apk",
   "updatedAt": "2026-11-30",
-  "notes": "v3.11：底图文字恢复清晰、横屏按钮归位、启动自动检查更新。"
+  "notes": "底图字号两档，默认大字：地名放大2倍且笔画不再粘连"
 }
