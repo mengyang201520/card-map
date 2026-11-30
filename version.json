@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 34,
-  "latestVersionName": "3.15",
+  "latestVersionCode": 35,
+  "latestVersionName": "3.15.1",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.15.34/card-map-v3.15.34.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.15.1.35/card-map-v3.15.1.35.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.15.34/card-map-v3.15.34.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.15.34/card-map-v3.15.34.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.15.34/card-map-v3.15.34.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.15.1.35/card-map-v3.15.1.35.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.15.1.35/card-map-v3.15.1.35.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.15.1.35/card-map-v3.15.1.35.apk"
   ],
-  "apkSize": 55318713,
-  "sha256": "4349772bf73108fa65066e34789f70f9c0030554eb356ef582776f7c12cd1ed5",
-  "releaseTag": "v3.15.34",
-  "assetName": "card-map-v3.15.34.apk",
+  "apkSize": 55326905,
+  "sha256": "cd93f3761f6ac4fc8f3639f8ee1ab36d502e1a936b6746d668be56c677f1676e",
+  "releaseTag": "v3.15.1.35",
+  "assetName": "card-map-v3.15.1.35.apk",
   "updatedAt": "2026-11-30",
-  "notes": "v3.15：筛选栏折叠成 10 组可拖动排序，新增天气/气温/行程条件与气温排序；出行计划变月历三档；支持自建年卡与自建景点；数据可整体导出导入；全局非线性动画。"
+  "notes": "v3.15.1：出行计划日历改为抽屉式，上滑收起下滑拉出、下方常驻完整瀑布流；新建年卡与景点后立即刷新；修复年卡管理弹窗重叠；出行计划数据拆成导出/导入/清空三个按钮；设置新增更新公告。"
 }
