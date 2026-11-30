@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 32,
-  "latestVersionName": "3.13",
+  "latestVersionCode": 33,
+  "latestVersionName": "3.14",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.13.32/card-map-v3.13.32.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.14.33/card-map-v3.14.33.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.13.32/card-map-v3.13.32.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.13.32/card-map-v3.13.32.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.13.32/card-map-v3.13.32.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.14.33/card-map-v3.14.33.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.14.33/card-map-v3.14.33.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.14.33/card-map-v3.14.33.apk"
   ],
-  "apkSize": 55269561,
-  "sha256": "a3a572aaaff6e761f7a67a915b762ef6839706e48ef5a6806baf33e2fb929f95",
-  "releaseTag": "v3.13.32",
-  "assetName": "card-map-v3.13.32.apk",
+  "apkSize": 55273657,
+  "sha256": "a567c90545cd595a541b0010884df97e2dd60a33e5330941f2d6738f7150521a",
+  "releaseTag": "v3.14.33",
+  "assetName": "card-map-v3.14.33.apk",
   "updatedAt": "2026-11-30",
-  "notes": "v3.13：打卡记时间、可多次，足迹页显示次数与最近一次；新增打卡记录瀑布流和出行计划页；导航三栏；地铁图有站名了。"
+  "notes": "v3.14：打卡可一键「再次打卡」记当前时间；选景点支持搜索+筛选+多选，并与年卡地图同步；一条计划可放多个景点；详情页可直接加入出行计划。"
 }
