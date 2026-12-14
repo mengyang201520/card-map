@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 36,
-  "latestVersionName": "3.16",
+  "latestVersionCode": 37,
+  "latestVersionName": "3.17",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.16.36/card-map-v3.16.36.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.16.36/card-map-v3.16.36.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.16.36/card-map-v3.16.36.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.16.36/card-map-v3.16.36.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk"
   ],
-  "apkSize": 55335097,
-  "sha256": "7340cde4e1bdc9d35de2c22a4b2af273f8fa65545301c2810fc4e4dbda923523",
-  "releaseTag": "v3.16.36",
-  "assetName": "card-map-v3.16.36.apk",
-  "updatedAt": "2026-11-30",
-  "notes": "v3.16：升级后首启弹本版更新通告（含 GitHub 地址与小红书账号）；出行计划日历动画放缓改缓停、月历左右滑换月、点标题选年月、双击看/建行程；自定义卡可改可删；筛选栏拖动跟手、贴边慢速逐格；出行计划导出/导入/清空改用与足迹一致的图标。"
+  "apkSize": 55347385,
+  "sha256": "ad6ddf13d9005944b16b2779805891d8c5020943dd82644e3bbc37c1255caaf4",
+  "releaseTag": "v3.17.37",
+  "assetName": "card-map-v3.17.37.apk",
+  "updatedAt": "2026-12-14",
+  "notes": "v3.17：打卡按年卡分开记并显示每张卡的省钱与利用率，新增青绿到墨夜共 9 套主题可一键换肤。"
 }
