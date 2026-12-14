@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 39,
-  "latestVersionName": "3.19",
+  "latestVersionCode": 40,
+  "latestVersionName": "3.20",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.20.40/card-map-v3.20.40.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.20.40/card-map-v3.20.40.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.20.40/card-map-v3.20.40.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.20.40/card-map-v3.20.40.apk"
   ],
   "apkSize": 55347385,
-  "sha256": "f0a93054ffae485faeb78b3772440ecd7cdf9dd0f01d893cddca7192b1467e66",
-  "releaseTag": "v3.19.39",
-  "assetName": "card-map-v3.19.39.apk",
+  "sha256": "163c90d35c7446a2f224bb41cadd9a97e6640d1d813bdac41b78299bf05ced82",
+  "releaseTag": "v3.20.40",
+  "assetName": "card-map-v3.20.40.apk",
   "updatedAt": "2026-12-14",
-  "notes": "v3.19：移除主题风格、胶囊合并成一排、足迹显示各卡打卡来源次数、再次打卡也选卡、改卡只列景点所在卡。"
+  "notes": "v3.20：足迹移除全部按钮、多选自动看全部合计/单选写明该卡、顶部抽屉加拖拽横杆并修正遮挡错位。"
 }
