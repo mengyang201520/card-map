@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 37,
-  "latestVersionName": "3.17",
+  "latestVersionCode": 38,
+  "latestVersionName": "3.18",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.17.37/card-map-v3.17.37.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk"
   ],
-  "apkSize": 55347385,
-  "sha256": "ad6ddf13d9005944b16b2779805891d8c5020943dd82644e3bbc37c1255caaf4",
-  "releaseTag": "v3.17.37",
-  "assetName": "card-map-v3.17.37.apk",
+  "apkSize": 55351481,
+  "sha256": "a1bbe22d6e58a3d09e0b6c36d275a977c48edb354c28e13725086c88c2232da7",
+  "releaseTag": "v3.18.38",
+  "assetName": "card-map-v3.18.38.apk",
   "updatedAt": "2026-12-14",
-  "notes": "v3.17：打卡按年卡分开记并显示每张卡的省钱与利用率，新增青绿到墨夜共 9 套主题可一键换肤。"
+  "notes": "v3.18：足迹墙按卡视图与统计，主题换肤覆盖地图底图等更多界面，打卡必选卡且选卡窗更小巧、记录可改卡，发布新版打开即提醒。"
 }
