@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "latestVersionCode": 38,
-  "latestVersionName": "3.18",
+  "latestVersionCode": 39,
+  "latestVersionName": "3.19",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk",
+  "apkUrl": "https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk",
-    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk",
-    "https://github.com/mengyang201520/card-map/releases/download/v3.18.38/card-map-v3.18.38.apk"
+    "https://gh-proxy.com/https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk",
+    "https://ghfast.top/https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk",
+    "https://github.com/mengyang201520/card-map/releases/download/v3.19.39/card-map-v3.19.39.apk"
   ],
-  "apkSize": 55351481,
-  "sha256": "a1bbe22d6e58a3d09e0b6c36d275a977c48edb354c28e13725086c88c2232da7",
-  "releaseTag": "v3.18.38",
-  "assetName": "card-map-v3.18.38.apk",
+  "apkSize": 55347385,
+  "sha256": "f0a93054ffae485faeb78b3772440ecd7cdf9dd0f01d893cddca7192b1467e66",
+  "releaseTag": "v3.19.39",
+  "assetName": "card-map-v3.19.39.apk",
   "updatedAt": "2026-12-14",
-  "notes": "v3.18：足迹墙按卡视图与统计，主题换肤覆盖地图底图等更多界面，打卡必选卡且选卡窗更小巧、记录可改卡，发布新版打开即提醒。"
+  "notes": "v3.19：移除主题风格、胶囊合并成一排、足迹显示各卡打卡来源次数、再次打卡也选卡、改卡只列景点所在卡。"
 }
